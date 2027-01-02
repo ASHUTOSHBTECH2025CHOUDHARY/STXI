@@ -18,8 +18,6 @@
     "sponsorship_answer_inside_india": "No",
     "note": "Set requires_h1b_sponsorship=true if you need H-1B sponsorship for US roles. The engine uses sponsorship_answer_outside_india for any job whose location is not in India."
   },
-
   "location_preferences": [],
-
   "entries": {}
 }
